@@ -54,20 +54,20 @@
 
         Function {
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans  &trans            &trans             &kp LA(LEFT_ARROW)  &kp UP_ARROW    &kp LA(RIGHT_ARROW)  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans            &trans  &kp LC(PAGE_UP)    &kp LEFT_ARROW      &kp DOWN_ARROW  &kp RIGHT_ARROW      &trans
-&trans  &trans  &trans  &trans  &trans  &trans            &trans  &kp LC(PAGE_DOWN)  &trans              &trans          &trans               &trans
-        &trans  &trans  &trans  &trans  &trans            &trans  &trans             &trans              &trans          &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans               &kp LC(W)          &kp LA(LEFT_ARROW)  &kp UP_ARROW    &kp LA(RIGHT_ARROW)  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans            &kp LC(T)  &kp LC(PAGE_UP)    &kp LEFT_ARROW      &kp DOWN_ARROW  &kp RIGHT_ARROW      &trans
+&trans  &trans  &trans  &trans  &trans  &trans            &trans     &kp LC(PAGE_DOWN)  &trans              &trans          &trans               &trans
+        &trans  &trans  &trans  &trans  &trans            &trans     &trans             &trans              &trans          &trans
             >;
         };
 
         numbers {
             label = "Num / Nav";
             bindings = <
-&kp GRAVE        &kp N1  &kp N2   &kp N3   &kp N4  &kp N5   &kp N6            &kp N6                &kp N7                 &kp N8            &kp N9             &kp N0       &kp DEL
-&kp QUESTION     &kp F1  &kp F2   &kp F3   &kp F4  &kp F5             &trans  &kp PLUS              &kp MINUS              &kp ASTRK         &kp SLASH          &kp AT_SIGN
-&kp EXCLAMATION  &kp F6  &kp F7   &kp F8   &kp F9  &kp F10            &trans  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &kp EQUAL
-                 &trans  &kp F11  &kp F12  &trans  &trans             &trans  &trans                &trans                 &kp HASH          &kp EQUAL
+&kp GRAVE        &kp N1  &kp N2   &kp N3   &kp N4  &kp N5   &kp N6                 &kp N6                &kp N7                 &kp N8            &kp N9             &kp N0     &kp DEL
+&kp QUESTION     &kp F1  &kp F2   &kp F3   &kp F4  &kp F5             &kp AT_SIGN  &kp PLUS              &kp MINUS              &kp ASTRK         &kp SLASH          &kp EQUAL
+&kp EXCLAMATION  &kp F6  &kp F7   &kp F8   &kp F9  &kp F10            &kp PERCENT  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &kp SQT
+                 &trans  &kp F11  &kp F12  &trans  &trans             &trans       &kp COLON             &kp LCTRL              &kp AMPERSAND     &kp HASH
             >;
         };
 
